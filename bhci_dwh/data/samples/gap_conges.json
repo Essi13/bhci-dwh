@@ -1,0 +1,7 @@
+[
+  {"id_conge": "CG-2024-001", "matricule": "EMP-001", "type_conge": "Congé annuel", "date_debut": "2024-01-15", "date_fin": "2024-01-26", "nb_jours": 10, "statut": "Approuvé", "motif": "", "date_demande": "2024-01-05", "approuve_par": "EMP-004"},
+  {"id_conge": "CG-2024-002", "matricule": "EMP-002", "type_conge": "Congé maladie", "date_debut": "2024-02-01", "date_fin": "2024-02-05", "nb_jours": 5, "statut": "Approuvé", "motif": "Grippe", "date_demande": "2024-02-01", "approuve_par": "EMP-004"},
+  {"id_conge": "CG-2024-003", "matricule": "EMP-003", "type_conge": "Congé maternité", "date_debut": "2024-03-01", "date_fin": "2024-05-31", "nb_jours": 90, "statut": "Approuvé", "motif": "", "date_demande": "2024-02-10", "approuve_par": "EMP-004"},
+  {"id_conge": "CG-2024-004", "matricule": "EMP-005", "type_conge": "Congé annuel", "date_debut": "2024-04-08", "date_fin": "2024-04-12", "nb_jours": 5, "statut": "En attente", "motif": "Vacances", "date_demande": "2024-03-25", "approuve_par": null},
+  {"id_conge": "CG-2024-005", "matricule": "EMP-001", "type_conge": "Congé annuel", "date_debut": "2024-07-01", "date_fin": "2024-07-15", "nb_jours": 12, "statut": "Refusé", "motif": "Été", "date_demande": "2024-06-01", "approuve_par": "EMP-004"}
+]

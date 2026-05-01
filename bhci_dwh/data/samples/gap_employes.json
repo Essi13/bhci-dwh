@@ -1,0 +1,7 @@
+[
+  {"matricule": "EMP-001", "nom": "KONAN", "prenom": "Aya", "date_naissance": "1990-05-12", "sexe": "F", "poste": "Chargée de clientèle", "direction": "Direction Commerciale", "service": "Agence Plateau", "date_embauche": "2018-03-01", "statut": "Actif"},
+  {"matricule": "EMP-002", "nom": "BAMBA", "prenom": "Seydou", "date_naissance": "1985-11-22", "sexe": "M", "poste": "Analyste Risques", "direction": "Direction des Risques", "service": "Crédit", "date_embauche": "2015-06-15", "statut": "Actif"},
+  {"matricule": "EMP-003", "nom": "OUATTARA", "prenom": "Fatoumata", "date_naissance": "1992-08-07", "sexe": "F", "poste": "Assistante RH", "direction": "DRH", "service": "Paie", "date_embauche": "2020-01-10", "statut": "Actif"},
+  {"matricule": "EMP-004", "nom": "KONE", "prenom": "Ibrahim", "date_naissance": "1978-03-30", "sexe": "M", "poste": "Directeur Adjoint", "direction": "Direction Générale", "service": "Stratégie", "date_embauche": "2010-09-01", "statut": "Actif"},
+  {"matricule": "EMP-005", "nom": "DIALLO", "prenom": "Mariame", "date_naissance": "1995-12-14", "sexe": "F", "poste": "Développeuse", "direction": "Transformation Digitale", "service": "Dev", "date_embauche": "2022-04-04", "statut": "Actif"}
+]

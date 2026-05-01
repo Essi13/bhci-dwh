@@ -1,0 +1,6 @@
+[
+  {"id_reclamation": "REC-2024-001", "matricule": "EMP-001", "categorie": "Paie", "objet": "Erreur sur bulletin de salaire mars 2024", "description": "Prime de rendement non prise en compte dans le bulletin de mars", "date_creation": "2024-04-02", "statut": "Résolu", "date_resolution": "2024-04-05", "traite_par": "EMP-003", "satisfaction_score": 5},
+  {"id_reclamation": "REC-2024-002", "matricule": "EMP-002", "categorie": "Congé", "objet": "Solde de congé incorrect", "description": "Mon solde affiche 5 jours alors que j'en ai 12 disponibles", "date_creation": "2024-03-15", "statut": "En cours", "date_resolution": null, "traite_par": "EMP-003", "satisfaction_score": null},
+  {"id_reclamation": "REC-2024-003", "matricule": "EMP-005", "categorie": "Informatique", "objet": "Accès refusé à l'application GAP", "description": "Impossible de se connecter depuis le 10 mars", "date_creation": "2024-03-10", "statut": "Résolu", "date_resolution": "2024-03-11", "traite_par": "EMP-004", "satisfaction_score": 4},
+  {"id_reclamation": "REC-2024-004", "matricule": "EMP-004", "categorie": "Paie", "objet": "Remboursement frais de mission non effectué", "description": "Frais de déplacement Yamoussoukro du 5 février non remboursés", "date_creation": "2024-03-20", "statut": "En attente", "date_resolution": null, "traite_par": null, "satisfaction_score": null}
+]
